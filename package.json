@@ -1,0 +1,8 @@
+{
+  "name": "nihongo-n5",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs"
+  }
+}
