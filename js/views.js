@@ -60,7 +60,7 @@ export function renderShell(state) {
       <div class="sidebar-content">
         <nav aria-label="Điều hướng học tập">
           <div class="nav-label">Khóa học</div>
-          <ul class="nav-list">${[home, plan].map(nav).join("")}</ul>
+          <ul class="nav-list">${[home, plan].map(nav).join("")}<li><a href="exam.html" class="nav-button">${icon("list")}<span>Thi thử JLPT N5</span></a></li></ul>
           <div class="nav-label nav-label-spaced">Nội dung tự luyện</div>
           <ul class="nav-list">${modules.map(nav).join("")}</ul>
         </nav>
@@ -124,6 +124,7 @@ function homeView(state) {
         <div class="hero-actions">
           ${routeButton(savedChapter ? "Tiếp tục học" : "Mở lộ trình", "plan", "play", "primary", savedChapter?.id)}
           ${routeButton("Luyện hội thoại", "speak", "mic", "hero-secondary")}
+          <a href="exam.html" class="button hero-secondary">${icon("list")}<span>Thi thử N5</span></a>
         </div>
       </div>
       <div class="hero-image"><img src="assets/hero.jpg" alt="Người học đeo tai nghe và ghi chép bên cửa sổ nhìn ra núi Phú Sĩ" width="1152" height="768" fetchpriority="high"></div>

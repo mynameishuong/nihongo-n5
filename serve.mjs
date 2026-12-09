@@ -14,7 +14,7 @@ const contentTypes = {
   ".svg": "image/svg+xml",
   ".mp3": "audio/mpeg",
 };
-const pageFiles = /^\/(?:index\.html|css\/[a-z-]+\.css|js\/[a-z-]+\.js|assets\/[\w-]+\.(?:jpg|svg)|assets\/audio\/n5-[a-f0-9]{16}\.mp3)$/;
+const pageFiles = /^\/(?:index\.html|exam\.html|css\/[a-z-]+\.css|js\/[a-z-]+\.js|assets\/[\w-]+\.(?:jpg|svg)|assets\/audio\/n5-[a-f0-9]{16}\.mp3)$/;
 
 function audioRange(header, size) {
   const match = /^bytes=(\d*)-(\d*)$/.exec(header);
